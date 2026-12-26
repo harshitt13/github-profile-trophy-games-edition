@@ -177,7 +177,7 @@
   
           <text x="50%" y="18" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="13" fill="#e9eef7">PullRequest</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="10.5" fill="#a5b1c3">Ultra Puller</text>
-          <text x="50%" y="97" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="10" fill="#a5b1c3">191pt</text>
+          <text x="50%" y="97" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="10" fill="#a5b1c3">193pt</text>
           
     <style>
     @keyframes PullRequestRankAnimation {
@@ -194,7 +194,7 @@
     }
     </style>
     <path d="M15 101 H95 V104.2 H15 Z" opacity="0.3" fill="#6fb2ff" />
-    <path id="PullRequest-rank-progress" d="M15 101 H87.8 V104.2 H15 Z" fill="#6fb2ff" />
+    <path id="PullRequest-rank-progress" d="M15 101 H89.4 V104.2 H15 Z" fill="#6fb2ff" />
   
         </svg>
         
@@ -412,7 +412,7 @@
   
           <text x="50%" y="18" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="13" fill="#e9eef7">Experience</text>
           <text x="50%" y="85" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="10.5" fill="#a5b1c3">Intermediate Dev</text>
-          <text x="50%" y="97" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="10" fill="#a5b1c3">1217 days</text>
+          <text x="50%" y="97" text-anchor="middle" font-family="Consolas,Monaco,monospace" font-weight="700" font-size="10" fill="#a5b1c3">1218 days</text>
           
     <style>
     @keyframes ExperienceRankAnimation {
@@ -429,7 +429,7 @@
     }
     </style>
     <path d="M15 101 H95 V104.2 H15 Z" opacity="0.3" fill="#6fb2ff" />
-    <path id="Experience-rank-progress" d="M15 101 H28.351573187414502 V104.2 H15 Z" fill="#6fb2ff" />
+    <path id="Experience-rank-progress" d="M15 101 H28.461012311901506 V104.2 H15 Z" fill="#6fb2ff" />
   
         </svg>
         
